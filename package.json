@@ -1,6 +1,6 @@
 {
   "name": "@spacesops/pear-wrk-wdk",
-  "version": "1.1.1-beta.55",
+  "version": "1.1.1-beta.60",
   "description": "Spacesops WDK worklet bundle for React Native Bare (EVM, Spark, Bitcoin, TON, Tron, Solana)",
   "main": "index.js",
   "scripts": {
@@ -18,7 +18,7 @@
   "dependencies": {
     "@buildonspark/spark-frost-bare-addon": "0.0.12",
     "@scure/bip39": "^1.6.0",
-    "@spacesops/wdk-wallet-btc": "1.0.0-beta.25",
+    "@spacesops/wdk-wallet-btc": "1.0.0-beta.28",
     "@tetherto/wdk": "1.0.0-beta.15",
     "@tetherto/wdk-wallet-evm-erc-4337": "1.0.0-beta.14",
     "@tetherto/wdk-wallet-solana": "1.0.0-beta.12",
@@ -87,6 +87,10 @@
     "bare-type-stripper": "0.1.4",
     "bare-url": "2.4.7",
     "bare-zlib": "1.4.1",
+    "bare-assert": "1.2.0",
+    "bare-node-runtime": "1.5.0",
+    "bare-worker": "4.4.0",
+    "bare-thread": "1.2.4",
     "sodium-native": "5.1.0"
   },
   "files": [
